@@ -1,5 +1,7 @@
 # RehabFM
 
+[Current descriptor-based manuscript: methods, results and public counts check](studies/descriptor_multitask/)
+
 Research code for **RehabFM: A Multimodal Data Fusion Platform for Rehabilitation Classification**.
 
 RehabFM encodes heterogeneous EEG, EMG, ECG, EDA, IMU, force and skeleton inputs with modality-specific stems, channel pooling and a shared temporal encoder. Task-specific readouts use neural descriptors (F), statistical descriptors (S), or their concatenation (H). The repository documents the manuscript experiment, including negative results and implementation limitations.

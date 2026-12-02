@@ -1,0 +1,40 @@
+{
+  "status": "frozen_before_neural_training",
+  "seed": 0,
+  "backbone": "one shared 3-layer 64-wide 4-head Transformer",
+  "inputs": "All legal native nonlearned descriptors; train-only ANOVA top1024 and scaling; shared 128-to64 patch projection, 8 descriptor tokens",
+  "tasks": 23,
+  "training_records": 14615,
+  "labels": "original per-task class axes; in-house 3 grouped classes",
+  "losses": {
+    "weighted_cross_entropy": 1,
+    "masked_descriptor_reconstruction": 0.1
+  },
+  "training": "4 independent from-scratch models: three grouped validation folds then one full fit; each60x175 optimizer calls",
+  "optimizer": "AdamW lr0.0005 weight_decay0.01 clip1; 2%warmup cosine",
+  "class_weights": "inverse square root of fitting-split counts, mean normalized",
+  "validation": "3-fold StratifiedGroupKFold random_state20261120, preprocessing and main training exclude validation groups",
+  "candidates": [
+    "head",
+    "H_ET",
+    "H_ET20",
+    "H_RF",
+    "H_Ridge1",
+    "H_Ridge100",
+    "H_SVC1",
+    "H_SVC10",
+    "F_ET",
+    "F_SVC10",
+    "H_HGB"
+  ],
+  "large_pool_policy": "H_SVC candidates unavailable when full training pool exceeds2500 records",
+  "selection": "per task pooled OOF record accuracy, then task balanced accuracy, then candidate order; compare best alone to equal mixture of best two",
+  "primary": "OOF-selected F/H readout or neural head; every input traverses shared model and all classifier views include learned F",
+  "secondary": [
+    "uniform_H_ET",
+    "neural_head"
+  ],
+  "fixed_endpoints": "22 external1731 records and internal10patients (163records); all3x23 predictions sealed before scoring",
+  "qualifications": "Previously exposed benchmark; source identity and archive version limitations retained; input-adapter expansion differs from old common-waveform architecture",
+  "repair": "Only PSUL input descriptors replaced; labels, groups, folds and other tasks preserved"
+}

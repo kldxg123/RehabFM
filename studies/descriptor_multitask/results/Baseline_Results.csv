@@ -1,0 +1,12 @@
+method,correct,fixed_external_records,accuracy_percent,clinical_correct,clinical_patients
+rehabfm_transformer,1386,1731,80.0693,9,10
+rehabfm_mlp,1385,1731,80.0116,9,10
+adapted_extratrees,1379,1731,79.6649,9,10
+xgboost,1354,1731,78.2207,9,10
+resnet_H_ET,1350,1731,77.9896,8,10
+hist_gradient_boosting,1345,1731,77.7008,9,10
+rbf_svm,1336,1731,77.1808,9,10
+ft_H_ET,1320,1731,76.2565,8,10
+ft_F_ET,1317,1731,76.0832,8,10
+ft_head,1316,1731,76.0254,8,10
+ridge,1224,1731,70.7106,8,10

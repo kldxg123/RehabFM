@@ -1,0 +1,10 @@
+{
+  "python": "3.11.17",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "sklearn": "1.9.1",
+  "scipy": "1.17.1",
+  "cuda": "13.0",
+  "cpu": "Intel(R) Xeon(R) Platinum 8358 CPU @ 2.60GHz",
+  "backend": "CPU primary experiments, isolated GPU3 for archived CUDA folds"
+}

@@ -1,0 +1,65 @@
+{
+  "protocol": "Independent GaitPDB raw-data demonstration v1",
+  "data_version": "1.0.0",
+  "manifest_sha256": "44903ce52d5428ba218a9cdfd60d5646ab6674df4926233c756ae7c3c7cd50ec",
+  "file_checks": 306,
+  "excluded_short": 21,
+  "duplicate_descriptor_rows_removed": 3,
+  "feature_columns": 341,
+  "all_codes_in_cross_code_exact_duplicates_excluded": 4,
+  "unique_descriptor_rows_excluded_for_ambiguous_codes": 6,
+  "train_records": 192,
+  "test_records": 84,
+  "train_groups": 114,
+  "test_groups": 39,
+  "train_groups_control_PD": [
+    51,
+    63
+  ],
+  "test_groups_control_PD": [
+    17,
+    22
+  ],
+  "group_overlap": 0,
+  "split_seed": 20261202,
+  "splitter": "stratified holdout of full filename subject prefix",
+  "readout": "ExtraTrees, 300 trees, seed 0, all other sklearn defaults",
+  "recording": {
+    "n": 84,
+    "correct": 61,
+    "accuracy": 0.7261904761904762,
+    "balanced_accuracy": 0.5935672514619883,
+    "macro_F1": 0.5849624060150376,
+    "confusion_true_by_predicted": [
+      [
+        6,
+        21
+      ],
+      [
+        2,
+        55
+      ]
+    ]
+  },
+  "subject_majority": {
+    "n": 39,
+    "correct": 25,
+    "accuracy": 0.6410256410256411,
+    "balanced_accuracy": 0.5882352941176471,
+    "macro_F1": 0.5293103448275862,
+    "confusion_true_by_predicted": [
+      [
+        3,
+        14
+      ],
+      [
+        0,
+        22
+      ]
+    ]
+  },
+  "python": "3.11.17",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "sklearn": "1.9.1"
+}

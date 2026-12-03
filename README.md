@@ -45,3 +45,8 @@ This is a public source release. No additional license grant for project-authore
 ## Citation
 
 The manuscript is under preparation; no journal acceptance or DOI is claimed. `CITATION.cff` records the research-code title and authors.
+
+
+## Revision reproducibility supplement (3 December 2026)
+
+Public raw-data example, source input geometry and executable HAPT paired-summary audit are available in [studies/revision_20261203](studies/revision_20261203). Recorded comparison directions, frozen-random definitions and reproducibility scope are documented there.
